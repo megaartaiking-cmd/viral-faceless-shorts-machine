@@ -42,6 +42,15 @@ Create viral faceless YouTube Shorts, Reels and TikToks with a consistent AI cha
 
 Creators, freelancers, developers, marketers and business owners who want professional results from AI without writing complex prompts from scratch.
 
+## 🛠️ Troubleshooting Common Generation Problems
+
+- **Character looks different in every scene:** repeat the full character description word-for-word in each scene prompt, and change only the action, setting, and camera.
+- **Dialogue runs past 8 seconds:** cut to one short sentence per scene (roughly 12-15 words) and move the rest to the next scene.
+- **Video comes out landscape:** restate \"vertical 9:16\" in every scene prompt, not just the first, and check the generator's aspect setting before re-rendering.
+- **Hook feels flat:** open on the result or the conflict, not the setup — save the explanation for scene two.
+
+---
+
 ## 🔗 More Free Skills by MegaArtAiKing
 
 - [Make Any AI Model 10x Smarter — Universal Brain Skill](https://github.com/megaartaiking-cmd/universal-ai-upgrade)
